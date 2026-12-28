@@ -50,7 +50,7 @@ export PATH="$JAVA_HOME/bin:$PATH"
 
 产物：`app/build/outputs/apk/debug/app-debug.apk`。
 
-`local.properties` 里的 `sdk.dir` 指向本机 Android SDK，路径因机器而异，不要提交。release 构建目前**未配置签名**，需要自己在 `app/build.gradle` 里加 signingConfig 才能出可安装的 release 包。
+`local.properties` 里的 `sdk.dir` 指向本机 Android SDK，路径因机器而异，不要提交。
 
 ## 安装与配对
 
@@ -110,3 +110,4 @@ tools/       mock-companion.py（协议等价的服务端夹具）
 docs/        协议说明与截图
 gradle/      Gradle wrapper（无需本机安装 Gradle）
 ```
+release 构建已配置签名，可用于侧载测试（sideloaded testing）；正式分发前请确认签名配置符合发布要求。
